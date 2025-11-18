@@ -1,0 +1,1 @@
+Get funding fee rate
